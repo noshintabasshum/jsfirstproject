@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body>
+
+    <!-- page 1 start -->
+    <div id="loginScreen"
+        class="bg-[linear-gradient(to_right_top,#050c37,#122b60,#1d4c8d,#2070bb,#1297eb)] py-100 flex justify-center items-center">
+    <div id="loginForm" class="bg-white py-10 px-10 rounded-xl">
+        <h1 class="pb-5 text-4xl text-blue-900 font-[font-family: 'Google Sans', sans-serif;] font-bold">Enter Information</h1>
+        <input type="text" placeholder="Enter Your Number" class="border p-3 rounded-xl w-70 font-[font-family: 'Google Sans', sans-serif;] font-thin mb-5" ><br>
+        <input id="pinNum" type="password" placeholder="Enter Your pin" class="border p-3 rounded-xl w-70 font-[font-family: 'Google Sans', sans-serif;] font-thin" ><br>
+        <p id="loginError" class="text-red-500 hidden">
+Wrong PIN
+</p>
+        <div class="text-center">
+        <a href="#" class="bg-blue-400 rounded-[5px] p-2 mt-10 text-white inline-block">Log In</a>
+        </div>
+    </div>
+    <!-- page 2 start -->
+<div class="">
+    <div class="bg-white py-10 px-10 rounded-xl">
+        <h1 id="balanceText" class="border p-3 rounded-xl w-70 font-[font-family: 'Google Sans', sans-serif;] font-medium mb-5" >Balance:<h1>
+        <h1 class="pb-5 pt-10 text-3xl text-blue-900 font-[font-family: 'Google Sans', sans-serif;] font-semibold">Add Money</h1>
+        <input type="text" placeholder="Enter Your Number" class="border p-3 rounded-xl w-70 font-[font-family: 'Google Sans', sans-serif;] font-thin mb-5" id="addAmountInput"><br>
+        <div class="text-center">
+        <a href="#" class="bg-blue-400 rounded-[5px] p-2 text-white inline-block" id="addMoneyBtn">Add</a>
+        </div>
+        <h1 class="pb-5 pt-10 text-blue-900 text-3xl font-[font-family: 'Google Sans', sans-serif;] font-semibold">Cash Out</h1>
+        <input type="text" placeholder="Enter Your Number" class="border p-3 rounded-xl w-70 font-[font-family: 'Google Sans', sans-serif;] font-thin mb-5" id="cashoutAmountInput"><br>
+    <div class="text-center">
+        <a href="#" class="bg-blue-400 rounded-[5px] p-2 text-white inline-block" id="cashoutBtn">Cash Out</a>
+        </div>
+        
+    <!-- page 2 end -->
+    
+</div>
+    </div>
+    <!-- page 1 end -->
+    </div>
+    
+<script src="js/script.js"></script>
+</body>
+</html>
